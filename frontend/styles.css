@@ -1,0 +1,45 @@
+* {
+    font-family: systemm-ui, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card{
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0, 0, .1);
+    text-align: center;
+}
+
+input, button {
+    width: 100%;
+    margin-top: 1rem;
+    padding: .6rem;
+    box-sizing: border-box;
+}
+
+button {
+    background: purple;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover{
+    background: rgb(162, 82, 199);
+}
+
+#msg {
+    margin-top: 1rem;
+    color: #069669;
+    font-weight: bold;
+}
